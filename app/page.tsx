@@ -48,6 +48,12 @@ const timeline: TimelineEntry[] = [
     href: "https://www.ycombinator.com/founders/christian-vestergaard",
   },
   {
+    project: "Think Bubble",
+    type: "Minimal writing app for thinking",
+    category: "Hobby",
+    href: "https://thinkbubble.co",
+  },
+  {
     project: "nine three quarters",
     type: "Free lab for builders backed by unicorn founders",
     category: "Hobby",
